@@ -1,0 +1,5 @@
+{
+  "API_URL": "http://10.0.2.2:8000",
+  "EarthQuakes_Api_Url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2025-08-01&endtime=2025-08-09&minmagnitude=5",
+  "Long_Url_Sample": "https://www.tiktok.com/@theianclips/video/7529279028176440598?_r=1&u_code=d242md8cccbcdc&preview_pb=0&sharer_language=en&_d=ejemk38cmakglk&share_item_id=7529279028176440598&source=h5_m&timestamp=1753247115&utm_source=copy&tt_from=copy&enable_checksum=1&utm_medium=ios&share_link_id=F99D5436-AE68-4064-8E5C-0BEB53E12791&user_id=6600236718589329414&sec_user_id=MS4wLjABAAAAyrQL9PFH32x6ZXOIOWdmwSpQ2SCwME2UPfWPBmCAaz2cgPwXiRa696THiNDBq7Yg&social_share_type=0&ug_btm=b0,b2001&utm_campaign=client_share&link_reflow_popup_iteration_sharer=%7B%22follow_to_play_duration%22:-1,%22click_empty_to_play%22:1,%22profile_clickable%22:1,%22dynamic_cover%22:1%7D&share_app_id=1233"
+}
